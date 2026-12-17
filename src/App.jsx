@@ -1,5 +1,10 @@
 function App() {
-  return (<h1>Mi Ecommerce React</h1>)
+  return (
+  <div>
+    <h1>DecoHogar</h1>
+    <p>Pequeños detalles, grandes espacios</p>
+  </div>
+  )
 }
 
 export default App;

@@ -1,10 +1,8 @@
-# Mi Ecommerce React
+# DecoHogar
 
 ## Descripción
 
-Proyecto de e-commerce desarrollado como parte del curso de React de Coderhouse.
-
-Esta primera etapa incluye la configuración inicial, la limpieza de la plantilla de Vite y la preparación de la estructura de componentes.
+DecoHogar es un proyecto de tienda online de artículos de decoración para el hogar, desarrollado con React y Vite como parte del curso de Coderhouse.
 
 ## Tecnologías utilizadas
 
