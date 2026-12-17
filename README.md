@@ -1,16 +1,39 @@
-# React + Vite
+# Mi Ecommerce React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
 
-Currently, two official plugins are available:
+Proyecto de e-commerce desarrollado como parte del curso de React de Coderhouse.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Esta primera etapa incluye la configuración inicial, la limpieza de la plantilla de Vite y la preparación de la estructura de componentes.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+## Instalación y ejecución
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Descargar o clonar el repositorio.
+2. Abrir una terminal en la carpeta raíz del proyecto.
+3. Instalar las dependencias:
+
+    npm install
+
+4. Iniciar el servidor de desarrollo:
+
+    npm run dev
+
+5. Abrir en el navegador la dirección local que indique Vite.
+
+## Estructura del proyecto
+
+- src/: código fuente de la aplicación.
+- src/components/: carpeta destinada a componentes reutilizables.
+- src/assets/: recursos visuales del proyecto.
+
+## Estado del proyecto
+
+Primera pre-entrega de React para Coderhouse.
