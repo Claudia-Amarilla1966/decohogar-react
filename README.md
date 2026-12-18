@@ -30,7 +30,7 @@ DecoHogar es un proyecto de tienda online de artículos de decoración para el h
 
 - src/: código fuente de la aplicación.
 - src/components/: carpeta destinada a componentes reutilizables.
-- src/assets/: recursos visuales del proyecto.
+
 
 ## Estado del proyecto
 
