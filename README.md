@@ -30,8 +30,12 @@ DecoHogar es un proyecto de tienda online de artículos de decoración para el h
 
 - src/: código fuente de la aplicación.
 - src/components/: carpeta destinada a componentes reutilizables.
-
+  - Navbar.jsx: barra de navegación con el branding de DecoHogar, categorías de productos (Jarrones, Lámparas, Almohadones, Cuadros) y el widget del carrito.
+  - CartWidget.jsx: ícono de carrito con contador inicial hardcodeado.
+  - ItemListContainer.jsx: contenedor principal que recibe y muestra el mensaje de bienvenida mediante la prop greeting.
+- src/App.jsx: composición del layout principal y envío de props hacia los componentes hijos.
+- src/App.css y src/index.css: estilos base, diseño con Flexbox y clases de encabezado.
 
 ## Estado del proyecto
 
-Primera pre-entrega de React para Coderhouse.
+Segunda pre-entrega de React para Coderhouse (estructura de componentes, layout inicial y comunicación por props).

@@ -1,0 +1,49 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 25px;
+    background-color: #29343d;
+    border-radius: 12px;
+    border-bottom: 2px solid #61dafb;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    color: #b8eaf5;
+    font-size: 17px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+nav li:hover {
+    color: #d8b4f8;
+}
+
+.titulo-bienvenida {
+    font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+    font-weight: 600;
+    color: #61dafb;
+    text-align: center;
+    line-height: 1.2;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    border-bottom: 3px solid #61dafb;
+    padding-bottom: 15px;
+}
+
+.subtitulo-bienvenida {
+    font-size: 20px;
+    font-weight: 400;
+    color: #b8eaf5;
+    text-align: center;
+    margin-top: 0px;
+}

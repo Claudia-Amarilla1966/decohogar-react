@@ -1,10 +1,18 @@
+import Navbar from "./components/Navbar";
+import ItemListContainer from "./components/ItemListContainer";
+import './App.css';
+
+
 function App() {
   return (
-  <div>
-    <h1>DecoHogar</h1>
-    <p>Pequeños detalles, grandes espacios</p>
-  </div>
-  )
+    <>
+      <Navbar />
+
+      <ItemListContainer greeting="Bienvenidos a DecoHogar" />
+
+    <p className="subtitulo-bienvenida">Pequeños detalles, grandes espacios</p>
+    </>
+  );
 }
 
 export default App;
